@@ -47,6 +47,7 @@
 | [0088-merge-sorted-array](https://github.com/Ankesh64/leetcode/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/Ankesh64/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0443-string-compression](https://github.com/Ankesh64/leetcode/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/Ankesh64/leetcode/tree/master/0567-permutation-in-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Ankesh64/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ankesh64/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
@@ -83,6 +84,7 @@
 | [0073-set-matrix-zeroes](https://github.com/Ankesh64/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Ankesh64/leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Ankesh64/leetcode/tree/master/0242-valid-anagram) |
+| [0567-permutation-in-string](https://github.com/Ankesh64/leetcode/tree/master/0567-permutation-in-string) |
 | [1357-apply-discount-every-n-orders](https://github.com/Ankesh64/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2965-find-missing-and-repeated-values](https://github.com/Ankesh64/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Ankesh64/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -161,6 +163,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/Ankesh64/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Ankesh64/leetcode/tree/master/0242-valid-anagram) |
 | [0443-string-compression](https://github.com/Ankesh64/leetcode/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/Ankesh64/leetcode/tree/master/0567-permutation-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Ankesh64/leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ankesh64/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/Ankesh64/leetcode/tree/master/2409-count-days-spent-together) |
@@ -215,6 +218,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/Ankesh64/leetcode/tree/master/0567-permutation-in-string) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Ankesh64/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Ankesh64/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Ankesh64/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
