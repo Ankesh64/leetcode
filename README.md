@@ -46,6 +46,7 @@
 | [0075-sort-colors](https://github.com/Ankesh64/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Ankesh64/leetcode/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/Ankesh64/leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0443-string-compression](https://github.com/Ankesh64/leetcode/tree/master/0443-string-compression) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Ankesh64/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ankesh64/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
@@ -158,6 +159,7 @@
 | [0058-length-of-last-word](https://github.com/Ankesh64/leetcode/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/Ankesh64/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Ankesh64/leetcode/tree/master/0242-valid-anagram) |
+| [0443-string-compression](https://github.com/Ankesh64/leetcode/tree/master/0443-string-compression) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ankesh64/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/Ankesh64/leetcode/tree/master/2409-count-days-spent-together) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Ankesh64/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
