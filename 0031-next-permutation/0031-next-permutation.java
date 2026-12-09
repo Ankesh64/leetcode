@@ -10,13 +10,12 @@ class Solution {
             Arrays.sort(nums);
             return;
         }
-        int swapIdx = -1;
+
         for(int i=nums.length-1; i>pivot; i--){
             if(nums[i]>nums[pivot]){
-                swapIdx=i;
                 int temp = nums[pivot];
-                nums[pivot] = nums[swapIdx];
-                nums[swapIdx] = temp;
+                nums[pivot] = nums[i];
+                nums[i] = temp;
                 break;
             }
         }
