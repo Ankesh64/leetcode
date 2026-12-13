@@ -182,6 +182,7 @@
 | [0242-valid-anagram](https://github.com/Ankesh64/leetcode/tree/master/0242-valid-anagram) |
 | [0443-string-compression](https://github.com/Ankesh64/leetcode/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Ankesh64/leetcode/tree/master/0567-permutation-in-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/Ankesh64/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Ankesh64/leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ankesh64/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ankesh64/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
