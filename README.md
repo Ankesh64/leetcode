@@ -40,6 +40,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Ankesh64/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Ankesh64/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Ankesh64/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ankesh64/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Ankesh64/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Ankesh64/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ankesh64/leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -73,6 +74,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ankesh64/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Ankesh64/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Ankesh64/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ankesh64/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Ankesh64/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Ankesh64/leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Ankesh64/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -284,6 +286,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ankesh64/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2256-minimum-average-difference](https://github.com/Ankesh64/leetcode/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Ankesh64/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ankesh64/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Design
 |  |
 | ------- |
@@ -337,4 +340,8 @@
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Ankesh64/leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ankesh64/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
