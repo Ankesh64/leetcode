@@ -70,6 +70,7 @@
 | [0053-maximum-subarray](https://github.com/Ankesh64/leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ankesh64/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ankesh64/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Ankesh64/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ankesh64/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Ankesh64/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Ankesh64/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -192,6 +193,7 @@
 | [0567-permutation-in-string](https://github.com/Ankesh64/leetcode/tree/master/0567-permutation-in-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Ankesh64/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Ankesh64/leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Ankesh64/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ankesh64/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ankesh64/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Ankesh64/leetcode/tree/master/2301-match-substring-after-replacement) |
